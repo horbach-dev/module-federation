@@ -1,0 +1,23 @@
+{
+  "name": "host",
+  "version": "1.0.0",
+  "main": "./src/index.ts",
+  "scripts": {
+    "build:dev": "webpack --env mode=development",
+    "build:prod": "webpack --env mode=production",
+    "build:analyze": "webpack --env mode=production withAnalyzer=true",
+    "start": "webpack serve --open --env mode=development"
+  },
+  "dependencies": {
+    "@packages/build-config": "*",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/react": "^19.2.6",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  }
+}
